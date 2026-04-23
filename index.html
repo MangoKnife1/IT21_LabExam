@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Identity Cipher</title>
+</head>
+<body>
+
+    <div class="top"> 
+        <h1 class="animate__animated animate__backInLeft">Student Identity Cipher</h1>
+        <p class="animate__animated animate__backInRight">Caesar Cipher Security Demo</p>
+    </div>
+   
+    <div class="container">
+        <h3>Full Name</h3>
+        <input type="text" id="name" placeholder="Enter Full Name">
+
+        <h3>Year Level</h3>
+        <input type="text" id="year" placeholder="Enter Year Level">
+
+        <h3>Course</h3>
+        <input type="text" id="course" placeholder="Enter Course">
+
+        <h3>Shift Key (1-25)</h3>
+        <input type="number" id="shift" min="1" max="25" placeholder="Enter Shift">
+
+       <button class="btn-encrypt" onclick="encrypt()">Encrypt</button>
+        <button class="btn-decrypt" onclick="decrypt()">Decrypt</button>
+        <button class="btn-clear" onclick="clearText()">Clear</button>
+
+        <h3>Combined Plaintext</h3>
+        <textarea id="inputText" readonly></textarea>
+
+        <h3>Output Result</h3>
+        <textarea id="outputText" readonly></textarea>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

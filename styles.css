@@ -1,0 +1,79 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    background-image: url(hackerman.jpg);
+ background-size: cover;
+
+}
+
+@keyframes myanimation {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.top {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+h3 {
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 32%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+.btn-encrypt {
+    background-color: #27ae60;
+}
+
+.btn-decrypt {
+    background-color: #2980b9;
+}
+
+.btn-clear {
+    background-color: #c0392b;
+}
+
+button:hover {
+    opacity: 0.9;
+}
